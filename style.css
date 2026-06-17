@@ -1,0 +1,404 @@
+*{
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:linear-gradient( to bottom,#faf7f2,#ffffff);
+    color:#333;
+}
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:white;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.logo h2{
+    color:#4a3428;
+}
+
+nav ul{
+    list-style:none;
+}
+
+nav li{
+    display:inline-block;
+    margin-left:20px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#5f5f5f;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#2f2f2f;
+}
+
+a{
+    text-decoration:none;
+    color:#5f5f5f;
+}
+
+a:hover{
+    color:#2f2f2f;
+}
+
+.hero{
+    display:flex;
+    min-height:550px;
+}
+
+.hero_text{
+    width:50%;
+    background:rgba(74,52,40,0.95);
+    color:rgba(255,255,255,0.95);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    padding:60px;
+}
+
+.hero_text h1{
+    font-size:48px;
+    margin-bottom:20px;
+}
+
+.hero_text p{
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+.about_text a{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    padding:10px 18px;
+    margin:6px 6px 0 0;
+    border-radius:999px;
+    background:#f0efe9;
+    color:#4a4a4a;
+    text-decoration:none;
+    box-shadow:0 4px 12px rgba(0,0,0,0.08);
+    transition:transform 0.2s ease, background 0.2s ease, color 0.2s ease;
+}
+
+.about_text a:hover{
+    background:#e9ddb4;
+    color:#2f2f2f;
+    transform:translateY(-1px);
+}
+
+.btn{
+    display:inline-block;
+    width:180px;
+    text-align:center;
+    text-decoration:none;
+    padding:15px;
+    color:white;
+    border-radius:30px;
+    background:
+    hsla(35,60%,55%,0.9);
+}
+
+.hero_image{
+    width:50%;
+}
+
+.hero_image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    opacity:0.9;
+}
+
+.about{
+    display:flex;
+    align-items:center;
+    gap:40px;
+    padding:80px 8%;
+}
+
+.about_image{
+    flex:1;
+}
+
+.about_image img{
+    width:100%;
+    border-radius:15px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.15);
+}
+
+.about_text{
+    flex:1;
+}
+
+.about_text h2{
+    margin-bottom:20px;
+    color:#4a3428;
+}
+
+.about_text p{
+    line-height:1.8;
+}
+
+main{
+    width:100%;
+}
+
+#services{
+    padding:60px 8%;
+    text-align:center;
+    max-width:600px;
+    margin:0 auto 40px;
+}
+
+#services h2{
+    margin-bottom:20px;
+}
+
+.cards{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+    margin-bottom:0;
+}
+
+.card{
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.15);
+    min-height:300px;
+}
+
+.card:first-child{
+    width:100%;
+}
+
+#menu{
+    width:48%;
+    display:inline-block;
+    vertical-align:top;
+    padding:0 2%;
+    box-sizing:border-box;
+}
+
+#reviews{
+    width:48%;
+    display:inline-block;
+    vertical-align:top;
+    padding:0 2%;
+    box-sizing:border-box;
+}
+
+.service{
+    background:#f8f2e9;
+}
+.product{
+    background:#efe3d0;
+    min-height:300px;
+}
+
+.menu-item{
+    display:flex;
+    justify-content:space-between;
+    margin:12px 0;
+    padding-bottom:8px;
+    border-bottom:1px solid #d8cfc5;
+}
+
+.menu-item span:first-child{
+    font-weight:500;
+}
+
+.menu-item span:last-child{
+    font-weight:bold;
+    color:#4a3428;
+}
+
+.review{
+    background:#faf7f2;
+}
+
+.reviews_section{
+    padding:30px;
+    background:#faf7f2;
+    border-radius:15px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.15);
+    min-height:300px;
+    display:flex;
+    flex-direction:column;
+}
+
+.reviews_section h3{
+    text-align:center;
+    margin-bottom:25px;
+    color:#4a3428;
+}
+
+.review-item{
+    padding:15px;
+}
+
+.review-text{
+    font-style:italic;
+    color:#333;
+    margin-bottom:8px;
+    line-height:1.6;
+}
+
+.review-stars{
+    color:#c8a97e;
+    font-size:16px;
+    margin-bottom:5px;
+    letter-spacing:2px;
+}
+
+.review-author{
+    color:#666;
+    font-size:13px;
+    font-weight:bold;
+}
+
+.review-divider{
+    border:none;
+    border-top:1px solid #d4ccc3;
+    margin:15px 0;
+}
+
+#gallery{
+    padding:80px 8%;
+    text-align:center;
+}
+
+.gallery{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+    max-width:940px;
+    margin:auto;
+    align-items:center;
+}
+
+.gallery-row{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    width:100%;
+}
+
+.gallery-row figure{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    width:280px;
+}
+
+.gallery img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:15px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.15);
+}
+
+figcaption{
+    margin-top:10px;
+    margin-bottom:0;
+}
+
+
+#contact{
+    width:100%;
+    margin:0;
+    padding:80px 8% 100px;
+    text-align:left;
+    background:radial-gradient(circle at top right, #c2ae97, #7a553c);
+}
+
+#contact h2{
+    margin-bottom:20px;
+    color:#ffffff;
+}
+
+#contact p{
+    margin:10px 0;
+    color:#ffffff;
+}
+
+#contact strong{
+    color:#ffffff;
+}
+
+address{
+    margin-top:20px;
+    color:#ffffff;
+}
+
+footer{
+    background:#4a3428;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+@media screen and (max-width:768px){ 
+    header{ 
+        flex-direction:column; 
+        text-align:center; 
+    } 
+    
+    nav ul{ 
+        margin-top:15px; 
+    } 
+
+    nav li{ 
+        display:block; 
+        margin:10px 0; 
+    } 
+    
+    .hero{ 
+        flex-direction:column; 
+    } 
+    
+    .hero-text, .hero-image{ 
+        width:100%; 
+    } 
+    
+    .hero-text{ 
+        text-align:center; 
+        padding:40px; 
+    } 
+    
+    .hero-text h1{ 
+        font-size:32px; 
+    } 
+    
+    .about{ 
+        flex-direction:column; 
+    } 
+
+    .cards{ 
+        flex-direction:column; 
+    } 
+
+    .gallery-row figure{ 
+        width:100%; 
+        max-width:350px; 
+    } 
+
+    .gallery img{ 
+        width:100%; 
+        height:auto; 
+    } 
+
+    #contact{ 
+        text-align:center; 
+    } 
+}
